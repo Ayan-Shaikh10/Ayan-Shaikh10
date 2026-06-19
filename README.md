@@ -1,16 +1,81 @@
-## Hi there 👋
+Hi, I'm Ayan Nisar Shaikh 👋
 
-<!--
-**Ayan-Shaikh10/Ayan-Shaikh10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+🎓 B.Sc Information Technology Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+📍 Mumbai, Maharashtra
+
+
+💻 Interested in Android Development, Software Development, and Database Management
+
+
+🚀 Currently learning:
+
+
+
+
+Android Development
+
+
+Kotlin
+
+
+SQL
+
+
+Software Engineering
+
+
+
+
+🛠 Technologies:
+
+
+
+
+Java
+
+
+Kotlin
+
+
+PHP
+
+
+JavaScript
+
+
+MySQL
+
+
+Firebase
+
+
+Android Studio
+
+
+
+
+📚 Projects:
+
+
+
+
+Alumni Connect Portal
+
+
+Sudoku Solver Application
+
+
+Task Management Application
+
+
+Student Database Management System
+
+
+
+
+📫 Reach me at:
+ayan8779282612@gmail.com
+
