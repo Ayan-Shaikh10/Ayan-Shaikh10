@@ -1,11 +1,11 @@
 # Hi there, I'm Ayan Shaikh! 👋
 ### 📱 Android & Full-Stack Developer | Aspiring Software Engineer
 
-I am a final-year **Bachelor of Science in Information Technology** student at Mumbai University with an aggregate CGPA of **8.85**[span_1](start_span)[span_1](end_span). I am deeply passionate about mobile application architecture, full-stack web systems, and clean software design[span_2](start_span)[span_2](end_span). 
+I am a final-year **Bachelor of Science in Information Technology** student at Mumbai University with an aggregate CGPA of **8.85**. I am deeply passionate about mobile application architecture, full-stack web systems, and clean software design. 
 
-* 🌍 Based in Mumbai, Maharashtra, India[span_3](start_span)[span_3](end_span)
-* 💼 Seeking a Software Development, Android Development, or IT Internship[span_4](start_span)[span_4](end_span)
-* ⚡ Fun Fact: When I'm not coding, I'm solving algorithmic puzzles, watching anime, or competitive gaming[span_5](start_span)[span_5](end_span)
+* 🌍 Based in Mumbai, Maharashtra, India.
+* 💼 Currently working as an Software Developer Intern in a JMM Info-Tech and Looking for an Good Ways to accelerate my career growth & Learning.
+* ⚡ Fun Fact: When I'm not coding, I'm solving algorithmic puzzles, watching anime, or competitive gaming
 
 ---
 
@@ -14,27 +14,27 @@ I am a final-year **Bachelor of Science in Information Technology** student at M
 <table>
   <tr>
     <td><b>Programming Languages</b></td>
-    <td>Java, Kotlin, Python, PHP, JavaScript, C, C++[span_6](start_span)[span_6](end_span)</td>
+    <td>Java, Kotlin, Python, PHP, JavaScript, C, C++</td>
   </tr>
   <tr>
     <td><b>Android Development</b></td>
-    <td>Android Studio, Jetpack Compose, XML, Android SDK, Gradle, UI/UX, Dependencies[span_7](start_span)[span_7](end_span)</td>
+    <td>Android Studio, Jetpack Compose, XML, Android SDK, Gradle, UI/UX, Dependencies</td>
   </tr>
   <tr>
     <td><b>Web & Full-Stack</b></td>
-    <td>React, HTML, CSS, JavaScript, PHP[span_8](start_span)[span_8](end_span)</td>
+    <td>React, HTML, Tailwind CSS, JavaScript <td>
   </tr>
   <tr>
     <td><b>Databases & Cloud</b></td>
-    <td>MySQL, SQLite, PostgreSQL, Firebase[span_9](start_span)[span_9](end_span)</td>
+    <td>MySQL, SQLite, Firebase</td>
   </tr>
   <tr>
     <td><b>Core CS Concepts</b></td>
-    <td>OOP, Data Structures & Algorithms (DSA), DBMS, SDLC, API Integration, Computer Networks, Protocols[span_10](start_span)[span_10](end_span)</td>
+    <td>OOP, Data Structures & Algorithms (DSA), DBMS, SDLC, API Integration, Computer Networks, Protocols</td>
   </tr>
   <tr>
     <td><b>Tools & Platforms</b></td>
-    <td>Git & GitHub, Version Control, Visual Studio, Agile & Scrum[span_11](start_span)[span_11](end_span)</td>
+    <td>Git & GitHub, Version Control, Visual Studio, Agile & Scrum</td>
   </tr>
 </table>
 
@@ -43,12 +43,12 @@ I am a final-year **Bachelor of Science in Information Technology** student at M
 ## 🚀 Featured Projects
 
 ### 📱 Sudoku Solver Application
-> *An Android application capable of solving Sudoku puzzles automatically using algorithmic logic.*[span_12](start_span)[span_12](end_span)
-* **Technologies:** Java, Android Studio, XML, SQLite, Backtracking Algorithm[span_13](start_span)[span_13](end_span)
-* **Core Impact:** Implemented a recursive **Backtracking Algorithm** for efficient puzzle resolution, built comprehensive input validation/error handling, and designed an interactive user interface[span_14](start_span)[span_14](end_span).
+> *An Android application capable of solving Sudoku puzzles automatically using algorithmic logic.
+* **Technologies:** Java, Android Studio, XML, SQLite, Backtracking Algorithm.
+* **Core Impact:** Implemented a recursive **Backtracking Algorithm** for efficient puzzle resolution, built comprehensive input validation/error handling, and designed an interactive user interface.
 
 ### 🌐 Alumni - Connect Portal
-> *A full-stack web application developed during a hackathon to bridge students, mentors, and alumni.*[span_15](start_span)[span_15](end_span)
+> *A full-stack web application developed during a hackathon to bridge students, mentors, and alumni.<a href="https://github.com/Ayan-Shaikh10/Alumni-Link"> Alumni-Link </a>
 * **Technologies:** HTML, CSS, JavaScript, Firebase, MySQL[span_16](start_span)[span_16](end_span)
 * **Core Impact:** Created during the **Hackovium Hackathon**; implemented secure multi-role authentication, structured a mentor recommendation algorithm, and managed event scheduling[span_17](start_span)[span_17](end_span).
 
